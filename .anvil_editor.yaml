@@ -1,9 +1,7 @@
 unique_ids:
   assets:
     theme.css: KDMFKR65FLFM65UM4ILJS2XRLUEMD6CE
-  forms:
-    Layouts.BaseLayout: T7KAMJWPAYFNFEKZNHEOGGSCCVQCAAHL
-  modules:
-    Layouts: YBRKYYZJBAKARFSVO5BIIGCUB5PVLWXN
+  forms: {}
+  modules: {}
   scripts: {}
   server_modules: {}
